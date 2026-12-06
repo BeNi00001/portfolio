@@ -1,9 +1,9 @@
 @import "tailwindcss";
 
 @theme {
-    --color-my-blue: #7dd3fc;
-    --color-my-pink: #f472b6;
-    --color-my-purple: #8b5cf6;
+    --color-my-blue: #0369a1;
+    --color-my-pink: #be185d;
+    --color-my-purple: #6d28d9;
 }
 
 html {
