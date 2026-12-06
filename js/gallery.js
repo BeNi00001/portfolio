@@ -22,7 +22,7 @@ photos.forEach(function (photo) {
     li.dataset.category = photo.category;
 
     button.type = 'button';
-    button.className = 'open-image block w-full overflow-hidden rounded-lg';
+    button.className = 'open-image block w-full overflow-hidden rounded-lg cursor-pointer';
 
     img.src = photo.src;
     img.alt = photo.alt;
@@ -46,6 +46,7 @@ photos.forEach(function (photo) {
 const filterButtons = document.querySelectorAll('[data-filter]');
 const items = document.querySelectorAll('#gallery li');
 
+// Visa/dölj galleriobjekt beroende på vilken filterknapp som klickades
 filterButtons.forEach(function (button) {
     button.addEventListener('click', function () {
         const selected = button.dataset.filter;
@@ -70,6 +71,7 @@ const lightboxTitle = document.querySelector('#lightbox-title');
 const lightboxText  = document.querySelector('#lightbox-text');
 const closeButton   = document.querySelector('#lightbox-close');
 
+// Fyll lightboxen med den klickade bildens innehåll och öppna den
 document.querySelectorAll('.open-image').forEach(function (button) {
     button.addEventListener('click', function () {
         const item = button.closest('li');

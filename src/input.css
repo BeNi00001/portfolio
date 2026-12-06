@@ -1,5 +1,6 @@
 @import "tailwindcss";
 
+/* Egna varumärkesfärger, mörkare än de ursprungliga pastellfärgerna för att klara WCAG AA-kontrast mot vitt */
 @theme {
     --color-my-blue: #0369a1;
     --color-my-pink: #be185d;
@@ -17,6 +18,7 @@ h1{
     font-size: 25px;
 }
 
+/* Markerar vilken navigeringslänk som matchar aktuell sida (aria-current="page") */
 nav a[aria-current="page"] {
     font-weight: bold;
     text-decoration: underline;
